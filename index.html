@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#7047eb">
+  <title>Team Hours &amp; Availability</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="brand-mark">T</span><span>Team Hours</span></div>
+      <nav aria-label="Main navigation">
+        <p class="nav-label">WORKSPACE</p>
+        <button class="nav-item active" data-view="home"><span>⌂</span>Home</button>
+        <button class="nav-item" data-view="log"><span>＋</span>Log Hours</button>
+        <button class="nav-item" data-view="history"><span>◷</span>My History</button>
+        <button class="nav-item" data-view="availability"><span>▦</span>Team Availability</button>
+        <button class="nav-item" data-view="meetings"><span>♙</span>Meetings <b class="badge">2</b></button>
+        <button class="nav-item" data-view="reports"><span>▥</span>Reports</button>
+        <p class="nav-label">MANAGE</p>
+        <button class="nav-item admin-only" data-view="admin"><span>⚙</span>Admin</button>
+        <button class="nav-item" data-view="help"><span>?</span>Help &amp; Guidelines</button>
+      </nav>
+      <div class="profile"><div class="avatar">AJ</div><div><strong>Alex Johnson</strong><small>Team Member</small></div><button aria-label="Profile menu">⋮</button></div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="Toggle menu">☰</button>
+        <div><h1 id="pageTitle">Good morning, Alex <span>👋</span></h1><p>Here’s how your week is looking.</p></div>
+        <div class="header-actions"><button class="icon-button" aria-label="Notifications">♢<i></i></button><button class="primary-button" data-open-log>＋ Log hours</button></div>
+      </header>
+
+      <section class="view active" id="home-view">
+        <div class="week-row"><button aria-label="Previous week">‹</button><div><strong>This week</strong><span>Monday, July 27 – Sunday, August 2</span></div><button aria-label="Next week">›</button></div>
+
+        <article class="hero-card">
+          <div class="hero-top"><div><span class="eyebrow">WEEKLY PROGRESS</span><h2>You're on your way to Tier C</h2><p>Just <strong>2 h 15 min</strong> more to unlock the next tier.</p></div><div class="tier-pill">TIER B</div></div>
+          <div class="progress-head"><span><strong>7 h 45 min</strong> approved</span><span>10 h goal</span></div>
+          <div class="progress"><i style="width:77.5%"></i><b style="left:30%"></b><b style="left:60%"></b></div>
+          <div class="progress-labels"><span>0h</span><span>Tier A · 3h</span><span>Tier B · 6h</span><span>Tier C · 10h</span></div>
+        </article>
+
+        <div class="metrics">
+          <article class="metric"><div class="metric-icon purple">◷</div><span>Hours worked</span><strong>7<small>h</small> 45<small>m</small></strong><em class="positive">↑ 1h 20m vs last week</em></article>
+          <article class="metric"><div class="metric-icon mint">◇</div><span>Current tier</span><strong>Tier B</strong><em>6–9 approved hours</em></article>
+          <article class="metric"><div class="metric-icon lime">$</div><span>Est. payment</span><strong>$200</strong><em>Pending weekly approval</em></article>
+          <article class="metric"><div class="metric-icon orange">⋯</div><span>Pending approval</span><strong>1<small>h</small> 30<small>m</small></strong><em class="warning">2 submitted entries</em></article>
+        </div>
+
+        <div class="content-grid">
+          <article class="card activity-card"><div class="card-heading"><div><h3>Hours by activity</h3><p>Approved hours this week</p></div><button>•••</button></div><div class="activity-content"><div class="donut"><div><strong>7.75</strong><span>hours</span></div></div><div class="legend"><p><i class="c1"></i>Team Meeting <b>1.5h</b></p><p><i class="c2"></i>Individual Tasks <b>2.5h</b></p><p><i class="c3"></i>Emails &amp; Slack <b>1.0h</b></p><p><i class="c4"></i>Teammate Meetings <b>1.75h</b></p><p><i class="c5"></i>Additional Tasks <b>1.0h</b></p></div></div></article>
+          <article class="card upcoming"><div class="card-heading"><div><h3>Upcoming meetings</h3><p>Your next scheduled meetings</p></div><button class="text-button" data-view-target="meetings">View all</button></div><div class="meeting"><div class="date"><b>30</b><span>JUL</span></div><div><strong>Weekly team sync</strong><p>10:00 – 11:00 AM · Google Meet</p><span class="person"><i class="mini-avatar">MK</i> Maya + 5 others</span></div><button>⋮</button></div><div class="meeting"><div class="date"><b>31</b><span>JUL</span></div><div><strong>Project Aurora check-in</strong><p>2:30 – 3:00 PM · Google Meet</p><span class="person"><i class="mini-avatar alt">DS</i> Daniel Smith</span></div><button>⋮</button></div></article>
+        </div>
+
+        <div class="content-grid lower">
+          <article class="card"><div class="card-heading"><div><h3>Recent entries</h3><p>Your latest time logs</p></div><button class="text-button" data-view-target="history">View history</button></div><div class="entry"><i class="entry-icon">▣</i><div><strong>Dashboard wireframes</strong><span>Individual Tasks · Today</span></div><b>2h 30m</b><em class="status approved">Approved</em></div><div class="entry"><i class="entry-icon">✉</i><div><strong>Client emails and Slack</strong><span>Emails &amp; Slack · Yesterday</span></div><b>1h 00m</b><em class="status submitted">Submitted</em></div><div class="entry"><i class="entry-icon">♙</i><div><strong>Team planning session</strong><span>Team Meeting · Jul 28</span></div><b>1h 30m</b><em class="status approved">Approved</em></div></article>
+          <article class="card slots"><div class="card-heading"><div><h3>Team availability</h3><p>Next open slots</p></div><button class="text-button" data-view-target="availability">Open calendar</button></div><div class="slot"><i class="mini-avatar coral">SR</i><div><strong>Sofia Rivera</strong><span>Today · 3:00 – 4:30 PM</span></div><em>Preferred</em><button>Request</button></div><div class="slot"><i class="mini-avatar blue">JT</i><div><strong>James Taylor</strong><span>Tomorrow · 9:00 – 11:00 AM</span></div><em>Available</em><button>Request</button></div></article>
+        </div>
+      </section>
+
+      <section class="view placeholder-view" id="availability-view"><div class="section-title"><div><h2>Team Availability</h2><p>Find the best time to connect with your team.</p></div><button class="primary-button">＋ Add availability</button></div><div class="card empty-feature"><div>▦</div><h3>Shared weekly calendar</h3><p>Open, preferred, tentative, booked, and unavailable slots appear here in the connected AppSheet application.</p></div></section>
+      <section class="view placeholder-view" id="meetings-view"><div class="section-title"><div><h2>Meetings</h2><p>Manage requests and upcoming conversations.</p></div><button class="primary-button">＋ Request meeting</button></div><div class="tabs"><button class="active">Requests <b>2</b></button><button>Upcoming</button><button>Past</button><button>Cancelled</button></div><div class="card empty-feature"><div>♙</div><h3>Two requests need your attention</h3><p>Accept, decline, suggest another time, or open the internal meeting calendar.</p></div></section>
+      <section class="view placeholder-view" id="history-view"><div class="section-title"><div><h2>My History</h2><p>Review and filter your work entries.</p></div></div><div class="card empty-feature"><div>◷</div><h3>Your detailed work history</h3><p>Switch between monthly calendar, weekly table, and searchable detail views.</p></div></section>
+      <section class="view placeholder-view" id="reports-view"><div class="section-title"><div><h2>Reports</h2><p>Generate secure reports for your approved data.</p></div><button class="primary-button">Export report</button></div><div class="card empty-feature"><div>▥</div><h3>Build a report</h3><p>Select a period, preview totals, then export an Excel-compatible file or PDF.</p></div></section>
+      <section class="view placeholder-view" id="admin-view"><div class="section-title"><div><h2>Administration</h2><p>Users, approvals, rules, integrations, and audit activity.</p></div></div><div class="card empty-feature"><div>⚙</div><h3>Administrator workspace</h3><p>This view is protected by role-based Show If rules and source-level security filters.</p></div></section>
+      <section class="view placeholder-view" id="help-view"><div class="section-title"><div><h2>Help &amp; Guidelines</h2><p>Everything you need to use Team Hours.</p></div></div><div class="card empty-feature"><div>?</div><h3>How weekly tiers work</h3><p>Approved time determines the weekly tier: Tier A at 3 hours, Tier B at 6 hours, and Tier C at 10 hours. Entries over 12 hours require admin review.</p></div></section>
+    </main>
+  </div>
+
+  <dialog id="logDialog"><form method="dialog"><div class="modal-head"><div><span class="eyebrow">NEW ENTRY</span><h2>Log Your Work</h2></div><button value="cancel" aria-label="Close">×</button></div><label>Work date<input type="date" value="2026-07-30" required></label><fieldset><legend>Entry method</legend><label class="radio"><input type="radio" name="method" checked> Start and end time</label><label class="radio"><input type="radio" name="method"> Manual duration</label></fieldset><div class="form-row"><label>Start time<input type="time" value="09:00"></label><label>End time<input type="time" value="10:30"></label></div><label>Activity category<select><option>Team Meeting</option><option>Emails and Slack</option><option>Individual Tasks</option><option>Additional Tasks</option></select></label><label>Description<textarea placeholder="What did you work on?" required></textarea></label><div class="modal-actions"><button value="draft" class="secondary-button">Save draft</button><button value="submit" class="primary-button">Submit for approval</button></div></form></dialog>
+  <div class="toast" id="toast">Entry submitted for approval</div>
+  <script src="src/scripts.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+CategoryID,CategoryName,Description,Active,Icon,DisplayOrder
+CAT_TEAM,Team Meeting,Recurring all-team meetings,TRUE,groups,1
+CAT_COMMS,Emails and Slack,Written team communication,TRUE,mail,2
+CAT_PEER,Teammate Meetings,One-to-one and small team meetings,TRUE,person,3
+CAT_INDIV,Individual Tasks,Focused individual work,TRUE,task,4
+CAT_ADD,Additional Tasks,Additional assigned work,TRUE,add_task,5
+CAT_SUPPORT,Supporting Team Tasks,Work supporting other team members,TRUE,support,6
+CAT_TRAIN,Training,Learning and development,TRUE,school,7
+CAT_ADMIN,Administrative Work,Administrative and operational work,TRUE,settings,8
+CAT_OTHER,Other,Other approved team work,TRUE,more_horiz,9
