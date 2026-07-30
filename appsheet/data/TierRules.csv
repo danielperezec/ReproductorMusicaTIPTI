@@ -1,0 +1,6 @@
+TierID,TierName,MinimumHours,MinimumHoursExclusive,MaximumHoursExclusive,MaximumHoursInclusive,DisplayedRange,PaymentAmount,Currency,RequiresAdminReview,Active,DisplayOrder
+TIER_BELOW,Below Minimum,0,,3,,0–2 hours,0,USD,FALSE,TRUE,1
+TIER_A,Tier A,3,,6,,3–5 hours,100,USD,FALSE,TRUE,2
+TIER_B,Tier B,6,,10,,6–9 hours,200,USD,FALSE,TRUE,3
+TIER_C,Tier C,10,,,12,10–12 hours,300,USD,FALSE,TRUE,4
+TIER_OVER,Over Target,,12,,,Above 12 hours,,USD,TRUE,TRUE,5

@@ -1,0 +1,16 @@
+GuidelineID,TierID,CategoryID,MinimumRecommendedHours,MaximumRecommendedHours,FixedRecommendedHours,GuidanceText,Active
+GA1,TIER_A,CAT_TEAM,,,1.5,Aim for 1.5 hours,TRUE
+GA2,TIER_A,CAT_COMMS,,,1,Aim for 1 hour,TRUE
+GA3,TIER_A,CAT_PEER,,,1,Aim for 1 hour,TRUE
+GA4,TIER_A,CAT_ADD,0,1.5,,Recommended range: 0–1.5 hours,TRUE
+GB1,TIER_B,CAT_TEAM,,,1.5,Aim for 1.5 hours,TRUE
+GB2,TIER_B,CAT_COMMS,,,1,Aim for 1 hour,TRUE
+GB3,TIER_B,CAT_PEER,,,2,Aim for 2 hours,TRUE
+GB4,TIER_B,CAT_INDIV,1,2,,Recommended range: 1–2 hours,TRUE
+GB5,TIER_B,CAT_ADD,0.5,3.5,,Recommended range: 0.5–3.5 hours,TRUE
+GC1,TIER_C,CAT_TEAM,,,1.5,Aim for 1.5 hours,TRUE
+GC2,TIER_C,CAT_COMMS,,,1,Aim for 1 hour,TRUE
+GC3,TIER_C,CAT_PEER,,,2.5,Aim for 2.5 hours,TRUE
+GC4,TIER_C,CAT_INDIV,2,3,,Recommended range: 2–3 hours,TRUE
+GC5,TIER_C,CAT_ADD,2,3,,Recommended range: 2–3 hours,TRUE
+GC6,TIER_C,CAT_SUPPORT,1,3,,Recommended range: 1–3 hours,TRUE
